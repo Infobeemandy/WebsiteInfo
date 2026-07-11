@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Infobee</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Inter,sans-serif;
+    background:#000;
+    color:white;
+}
+
+
+/* TOP SECTION */
+
+.hero{
+
+    width:100%;
+    height:100svh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.60)),
+    url("Back.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    padding:25px;
+
+}
+
+
+
+.content{
+
+    width:100%;
+    max-width:900px;
+
+    animation:fadeUp 1.4s ease;
+
+}
+
+
+
+h1{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:clamp(70px,12vw,160px);
+
+    font-weight:600;
+
+    letter-spacing:10px;
+
+}
+
+
+
+.line{
+
+    width:120px;
+
+    height:2px;
+
+    background:white;
+
+    margin:30px auto;
+
+}
+
+
+
+p{
+
+    max-width:650px;
+
+    margin:auto;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+}
+
+
+
+button{
+
+    margin-top:45px;
+
+    padding:18px 55px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid white;
+
+    color:white;
+
+    font-size:15px;
+
+    letter-spacing:5px;
+
+    cursor:pointer;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    background:white;
+
+    color:black;
+
+    transform:translateY(-5px);
+
+}
+
+
+
+/* SECOND SECTION */
+
+
+#tiktok{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.65)),
+    url("Here1.png");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+
+
+.card{
+
+    max-width:700px;
+
+    width:100%;
+
+}
+
+
+
+.card img{
+
+    width:220px;
+
+    max-width:90%;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.5);
+
+}
+
+
+
+.card h2{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:45px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.card p{
+
+    margin-bottom:30px;
+
+}
+
+
+
+.card a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    color:white;
+
+    border:1px solid white;
+
+    padding:15px 40px;
+
+    border-radius:50px;
+
+    margin:10px;
+
+    transition:.3s;
+
+}
+
+
+
+.card a:hover{
+
+    background:white;
+
+    color:black;
+
+}
+
+
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+@media(max-width:600px){
+
+h1{
+
+font-size:clamp(48px,18vw,72px);
+
+letter-spacing:3px;
+
+}
+
+
+.card h2{
+
+font-size:35px;
+
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<section class="hero">
+
+
+<div class="content">
+
+
+<h1>Infobee</h1>
+
+
+<div class="line"></div>
+
+
+<p>
+Welcome to my storage. Here you can see all my Mods and Texture Packs.
+</p>
+
+
+
+<button onclick="document.getElementById('tiktok').scrollIntoView({behavior:'smooth'});">
+
+ENTER
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+<section id="tiktok">
+
+
+<div class="card">
+
+
+<img src="Qr.jpg" alt="TikTok Profile">
+
+
+
+<h2>My Storage</h2>
+
+
+
+<p>
+TikTok: @Angkol_035
+</p>
+
+
+
+<a href="https://drive.google.com/drive/folders/1rS_B31iiY9IMCxMwWIUdeapUPQ-gL0Pe?usp=drive_link" target="_blank">
+Tpack
+</a>
+
+
+
+<a href="https://www.tiktok.com/@angkol_035" target="_blank">
+TikTok
+</a>
+
+
+
+<a href="https://drive.google.com/drive/folders/1YJZ-HCbIjmTq5BanKZi1SIvYH33yyCH5?usp=sharing" target="_blank">
+Mods
+</a>
+
+
+
+</div>
+
+
+</section>
+
+
+</body>
+</html>
